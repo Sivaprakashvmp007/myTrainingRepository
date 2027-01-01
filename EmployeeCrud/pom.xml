@@ -7,6 +7,7 @@
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>3.4.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
+		 <!-- Added loging for pom xml -->
 	</parent>
 	<groupId>com.sk</groupId>
 	<artifactId>EmployeeCrud</artifactId>
