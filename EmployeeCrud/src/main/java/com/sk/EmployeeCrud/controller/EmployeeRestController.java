@@ -29,7 +29,7 @@ public class EmployeeRestController {
 		return employeeService.getAllEmployee();
 
 	}
-
+//sk
 //	@GetMapping("/employee/{empId}")
 //	public ResponseEntity<String> getOneEmployee(@PathVariable int empId) {
 //		Employee employee = employeeService.getAnEmployee(empId);
